@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔮 神秘星空運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 星空運勢占卜 ✨</h1>
+            <p>閉上眼睛，深呼吸，點擊按鈕揭曉你今日的運勢。</p>
+        </header>
+
+        <main>
+            <div id="start-screen">
+                <button id="draw-btn" class="mystic-btn">🔮 進行占卜</button>
+            </div>
+
+            <div id="result-screen" class="hidden">
+                <div class="result-card">
+                    <h2 id="result-name">運勢名稱</h2>
+                    <p id="result-desc" class="desc">簡短說明</p>
+                    
+                    <div class="details">
+                        <p id="result-work">💼 工作：</p>
+                        <p id="result-study">📚 學業：</p>
+                        <p id="result-love">❤️ 愛情：</p>
+                        <p id="result-money">💰 金錢：</p>
+                    </div>
+
+                    <div class="conclusion-box">
+                        <p id="result-conclusion" class="conclusion">結語</p>
+                    </div>
+                </div>
+                <button id="redraw-btn" class="mystic-btn secondary">再占卜一次</button>
+            </div>
+        </main>
+        
+        <!-- 背景星空特效 -->
+        <canvas id="starfield"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
